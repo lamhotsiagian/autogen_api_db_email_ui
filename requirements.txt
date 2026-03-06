@@ -1,0 +1,6 @@
+autogen-agentchat
+autogen-ext[openai]
+python-dotenv
+httpx
+aiosqlite
+streamlit
